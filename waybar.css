@@ -99,14 +99,6 @@ window#waybar {
   color: #efe6ff;
   font-size: 11px;
   letter-spacing: 1px;
-  background: linear-gradient(
-    to right,
-    transparent 0%,
-    rgba(40, 20, 60, 0.55) 20%,
-    rgba(40, 20, 60, 0.55) 80%,
-    transparent 100%
-  );
-  border-radius: 6px;
 }
 
 /* Weather → purple */
