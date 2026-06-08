@@ -1,45 +1,48 @@
-@define-color background-color #0E0914ee;  /* Deep violet-black with transparency */
-@define-color border-color #9B5BFF;        /* Neon violet border */
-@define-color label #E2D9FF;               /* Soft lavender glow */
-@define-color image #E2D9FF;               /* Soft lavender glow */
-@define-color progress #C084FC;            /* Electric lilac progress bar */
+
+@define-color background-color #0E0914ee;
+@define-color border-color     #9B5BFF;
+@define-color label            #E2D9FF;
+@define-color image            #C084FC;
+@define-color progress         #C084FC;
 
 window {
-    background: @background-color;
-    border: 2px solid @border-color;
-    border-radius: 10px;
+  background: @background-color;
+  border: 1px solid #9B5BFF; box-shadow: 0 0 8px rgba(155, 91, 255, 0.5);
+  border-radius: 0;
+  opacity: 0.97;
 }
 
 #container {
-    padding: 15px;
+  padding: 4px 12px;
 }
 
-#image {
-    color: @image;
-    font-size: 48px;
+image {
+  color: @image;
+  -gtk-icon-size: 16px;
 }
 
-#label {
-    color: @label;
-    font-family: "JetBrainsMono Nerd Font";
-    font-size: 14px;
-    font-weight: bold;
-    margin: 10px 0;
+label {
+  color: @label;
+  font-family: "JetBrainsMono Nerd Font", monospace;
+  font-size: 10px;
+  font-weight: bold;
+  margin: 1px 0;
 }
 
 progressbar {
-    background: rgba(27, 42, 58, 0.5);
-    border-radius: 5px;
-    min-height: 10px;
+  min-height: 4px;
+  min-width: 120px;
 }
 
 progressbar > trough {
-    background: rgba(27, 42, 58, 0.5);
-    border-radius: 5px;
+  background: rgba(40, 25, 60, 0.6);
+  border-radius: 0;
+  min-height: 4px;
 }
 
 progressbar > trough > progress {
-    background: linear-gradient(90deg, @progress, @border-color);
-    border-radius: 5px;
-    box-shadow: 0 0 10px rgba(64, 196, 255, 0.3);
+  background: linear-gradient(90deg, @progress, @border-color);
+  border-radius: 0;
+  box-shadow: 0 0 5px rgba(192, 132, 252, 0.45);
+  min-height: 4px;
 }

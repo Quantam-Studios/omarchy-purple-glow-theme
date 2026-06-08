@@ -1,93 +1,139 @@
-@define-color foreground #E2D9FF;  /* Soft lavender glow */
-@define-color background #0E0914;  /* Deep violet black */
-@define-color primary   #9B5BFF;   /* Neon violet */
-@define-color secondary #C084FC;   /* Electric lilac */
-@define-color success   #7EFFF5;   /* Aqua glow */
-@define-color danger    #FF4C9E;   /* Magenta signal */
-@define-color warning   #F7CF47;   /* Soft gold */
-@define-color info      #B659FF;   /* Radiant purple */
-@define-color light     #F1E8FF;   /* Frosted lavender white */
-@define-color dark      #191226;   /* Deep amethyst shadow */
-@define-color muted     #2A1B3A;   /* Dim violet steel */
 
+/* ---------- Base ---------- */
 * {
-    font-family: "JetBrainsMono Nerd Font", monospace;
-    font-size: 13px;
-    min-height: 0;
+  background: transparent;
+  color: @foreground;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  min-height: 0;
+  font-family: "JetBrainsMono Nerd Font", monospace;
+  font-size: 13px;
 }
 
 window#waybar {
-    background: rgba(10, 14, 20, 0.9);
-    color: @foreground;
-    border-bottom: 2px solid @primary;
+  background: rgba(14, 9, 20, 0.97);
+  border-bottom: 1px solid rgba(155, 91, 255, 0.35);
 }
 
-#workspaces button {
-    padding: 0 5px;
-    background: transparent;
-    color: @muted;
-    border-bottom: 3px solid transparent;
-}
+.modules-left  { margin-left: 10px; }
+.modules-right { margin-right: 10px; }
 
-#workspaces button.active {
-    background: rgba(64, 196, 255, 0.1);
-    color: @primary;
-    border-bottom: 3px solid @primary;
-}
-
-#workspaces button:hover {
-    background: rgba(0, 176, 255, 0.2);
-    color: @secondary;
-}
-
-#cpu, #memory, #temperature, #network, #pulseaudio, #battery, #clock {
-    padding: 0 10px;
-    color: @foreground;
-}
-
-#cpu {
-    color: @secondary;
-}
-
-#memory {
-    color: @warning;
-}
-
-#temperature {
-    color: @danger;
-}
-
-#temperature.critical {
-    background: @danger;
-    color: @background;
-}
-
-#network {
-    color: @info;
-}
-
-#pulseaudio {
-    color: @primary;
-}
-
+/* ---------- Module padding ---------- */
+#custom-omarchy,
+#clock,
+#custom-weather,
+#custom-update,
+#custom-voxtype,
+#custom-screenrecording-indicator,
+#custom-idle-indicator,
+#custom-notification-silencing-indicator,
+#tray,
+#bluetooth,
+#network,
+#pulseaudio,
+#cpu,
 #battery {
-    color: @success;
+  padding: 0 7.5px;
 }
 
+#tray { margin-right: 10px; }
+#custom-expand-icon { padding: 0 8px; color: @secondary; }
+
+/* ---------- Workspaces ---------- */
+#workspaces button {
+  all: initial;
+  padding: 0 7px;
+  margin: 0 1px;
+  color: @muted;
+  font-family: "JetBrainsMono Nerd Font", monospace;
+  font-size: 13px;
+}
+#workspaces button.active,
+#workspaces button.focused {
+  color: #c084fc;
+  text-shadow: 0 0 7px rgba(192, 132, 252, 0.75);
+}
+
+/* ---------- Purple-glow accents ---------- */
+#custom-omarchy { color: @primary; text-shadow: 0 0 6px rgba(155, 91, 255, 0.55); }
+#clock          { color: #efe6ff; font-weight: bold; letter-spacing: 0.5px;
+                  text-shadow: 0 0 6px rgba(213, 76, 255, 0.45); }
+#custom-weather { color: @success; text-shadow: 0 0 5px rgba(126, 255, 245, 0.4); }
+#custom-update  { color: @warning; }
+#bluetooth      { color: @secondary; text-shadow: 0 0 5px rgba(182, 89, 255, 0.5); }
+#network        { color: @info;      text-shadow: 0 0 5px rgba(123, 158, 255, 0.45); }
+#pulseaudio     { color: @primary;   text-shadow: 0 0 5px rgba(155, 91, 255, 0.5); }
+#cpu            { color: @secondary; text-shadow: 0 0 5px rgba(182, 89, 255, 0.45); }
+#battery        { color: @success;   text-shadow: 0 0 5px rgba(126, 255, 245, 0.4); }
+
+/* Status-reactive */
+#battery.warning:not(.charging),
 #battery.critical:not(.charging) {
-    background: @danger;
-    color: @background;
-    animation: blink 0.5s linear infinite alternate;
+  color: #ff4c9e;
+  text-shadow: 0 0 6px rgba(255, 76, 158, 0.6);
+}
+#pulseaudio.muted,
+#pulseaudio.source-muted {
+  color: #ff4c9e;
 }
 
-#clock {
-    color: @light;
-    font-weight: bold;
+/* ---------- CAVA (audio visualizer) ---------- */
+#custom-cava {
+  min-width: 185px;
+  padding: 0 10px;
+  margin-left: 8px;
+  margin-right: 14px;
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-shadow:
+    0 0 4px rgba(155, 91, 255, 0.45),
+    0 0 8px rgba(213, 76, 255, 0.22);
 }
 
-@keyframes blink {
-    to {
-        background-color: @background;
-        color: @danger;
-    }
+/* ---------- Now Playing ---------- */
+#custom-now-playing {
+  min-width: 150px;
+  padding: 0 10px;
+  margin: 0 6px;
+  color: #efe6ff;
+  font-size: 11px;
+  letter-spacing: 1px;
+  background: linear-gradient(
+    to right,
+    transparent 0%,
+    rgba(40, 20, 60, 0.55) 20%,
+    rgba(40, 20, 60, 0.55) 80%,
+    transparent 100%
+  );
+  border-radius: 6px;
+}
+
+/* Weather → purple */
+#custom-weather {
+  color: #c084fc;
+  text-shadow: 0 0 5px rgba(192, 132, 252, 0.5);
+}
+
+/* Workspace hover → purple instead of blue */
+#workspaces button:hover {
+  background: rgba(155, 91, 255, 0.25);
+  box-shadow: inset 0 -2px #c084fc;
+  color: #efe6ff;
+}
+
+/* Hover feedback on clickable modules */
+#custom-omarchy:hover,
+#clock:hover,
+#custom-weather:hover,
+#bluetooth:hover,
+#network:hover,
+#pulseaudio:hover,
+#cpu:hover,
+#battery:hover,
+#custom-update:hover,
+#custom-voxtype:hover,
+#custom-expand-icon:hover {
+  background: rgba(155, 91, 255, 0.18);
+  box-shadow: inset 0 -2px #c084fc;
 }
