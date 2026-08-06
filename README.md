@@ -51,13 +51,20 @@ A vibrant neon-noir aesthetic for Omarchy. Built on a foundation of deep amethys
 
 ## What’s Themed
 - **Alacritty** — Deep violet backdrop with electric lilac cursor.
-- **Ghostty** Deep violet backdrop with electric lilac cursor.
+- **Ghostty** — Deep violet backdrop with electric lilac cursor.
 - **Btop** — Custom gradients shifting from deep violet to magenta.
 - **Hyprland** — Violet to radiant purple active borders.
-- **Waybar** — Lavender indicators with neon purple highlights.
+- **Hyprlock** — Matching lockscreen colors and glow.
+- **Waybar** — Lavender indicators with neon purple highlights and a dark purple-bordered tooltip background.
+- **Mako** — Notification popups tuned to the Purple Glow palette.
+- **Swayosd** — On-screen volume/brightness indicators in violet.
+- **Walker** — App launcher styled to match.
 - **Neovim** — Syntax highlighting mapped to the Purple Glow terminal palette.
+- **Micro** — Colorscheme for the micro terminal editor.
 - **Vencord** — Full Discord CSS theme for a unified experience.
-- **VS Code** - Implements the Darky Purple Theme.
+- **VS Code** — Implements the Darky Purple Theme.
+- **Fastfetch** — System info readout using the Purple Glow accents.
+- **Icons** — Matching icon theme reference.
 
 ---
 
