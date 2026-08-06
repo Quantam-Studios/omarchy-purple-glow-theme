@@ -114,6 +114,19 @@ window#waybar {
   color: #efe6ff;
 }
 
+/* ---------- Tooltips ---------- */
+tooltip {
+  background: rgba(14, 9, 20, 0.97);
+  border: 1px solid rgba(155, 91, 255, 0.45);
+  border-radius: 6px;
+  padding: 4px 8px;
+}
+tooltip label {
+  color: #efe6ff;
+  font-family: "JetBrainsMono Nerd Font", monospace;
+  font-size: 12px;
+}
+
 /* Hover feedback on clickable modules */
 #custom-omarchy:hover,
 #clock:hover,
