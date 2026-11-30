@@ -1,0 +1,137 @@
+# Purple Glow — custom Quickshell shell.toml
+# Overrides the generated defaults: no idle borders, vibrant violet accents,
+# violet→magenta gradient on hover.
+
+[bar]
+background       = "#0e0914"
+background-alpha = 1.0
+text             = "#c084fc"
+# Modules calling attention to themselves (recording, alerts, updates).
+active           = "#ff4c9e"
+scale-with-font  = true
+size-horizontal  = 26
+size-vertical    = 28
+
+[hyprland]
+# Shared border tokens. The accent gradient is what borders the popups/menus.
+active-border            = "rgb(9b5bff) rgb(d54cff) 45deg"
+active-border-foreground = "#b659ff"
+
+[controls]
+# No border when idle — only fill.
+normal-color        = "#e2d9ff"
+normal-fill-alpha   = 0.04
+normal-border       = "#b659ff"
+normal-border-width = 0
+normal-border-alpha = 0.0
+
+# Hover: violet→magenta gradient border.
+hover-cursor-color        = "#e2d9ff"
+hover-cursor-fill-alpha   = 0.10
+hover-cursor-border       = "rgb(9b5bff) rgb(d54cff) 45deg"
+hover-cursor-border-width = 1
+hover-cursor-border-alpha = 1.0
+
+# Keyboard focus mirrors hover.
+focus-color        = "#e2d9ff"
+focus-fill-alpha   = 0.10
+focus-border       = "rgb(9b5bff) rgb(d54cff) 45deg"
+focus-border-width = 1
+focus-border-alpha = 1.0
+
+# Selected: filled violet, no border.
+selected-color        = "#b659ff"
+selected-fill-alpha   = 0.22
+selected-border       = "#b659ff"
+selected-border-width = 0
+selected-border-alpha = 1.0
+
+pressed-fill-alpha   = 0.28
+selection-fill-alpha = 0.40
+
+[font]
+base-size = 12
+
+[popups]
+background       = "#0e0914"
+background-alpha = 1.0
+text             = "#c084fc"
+border           = "hyprland.active-border"
+border-alpha     = 1.0
+
+[tooltip]
+background       = "#0e0914"
+background-alpha = 0.97
+text             = "#c084fc"
+border           = "hyprland.active-border"
+border-alpha     = 1.0
+
+[notifications]
+background       = "#0e0914"
+background-alpha = 1.0
+text             = "#c084fc"
+border           = "hyprland.active-border"
+border-alpha     = 1.0
+countdown        = "#b659ff"
+
+[launcher]
+background                = "#0e0914"
+background-alpha          = 0.95
+text                      = "#c084fc"
+border                    = "hyprland.active-border"
+border-alpha              = 1.0
+scrim                     = "#0e0914"
+scrim-alpha               = 0.5
+selected-background       = "#b659ff"
+selected-background-alpha = 0.18
+selected-text             = "#ffffff"
+selected-border           = "hyprland.active-border"
+selected-border-alpha     = 1.0
+
+[menu]
+background                = "#0e0914"
+background-alpha          = 1.0
+text                      = "#c084fc"
+border                    = "hyprland.active-border"
+border-alpha              = 1.0
+scrim                     = "#0e0914"
+scrim-alpha               = 0.5
+selected-background       = "#b659ff"
+selected-background-alpha = 0.18
+selected-text             = "#ffffff"
+selected-border           = "hyprland.active-border"
+selected-border-alpha     = 1.0
+
+[polkit]
+background       = "#0e0914"
+background-alpha = 1.0
+text             = "#c084fc"
+text-error       = "#ff4c9e"
+border           = "hyprland.active-border"
+border-error     = "#ff4c9e"
+border-alpha     = 1.0
+scrim            = "#0e0914"
+scrim-alpha      = 0.5
+accent           = "#b659ff"
+
+[lock]
+background       = "#0e0914"
+background-alpha = 0.8
+text             = "#c084fc"
+placeholder      = "#896faf"
+text-error       = "#ff4c9e"
+border           = "hyprland.active-border"
+border-active    = "hyprland.active-border"
+border-error     = "#ff4c9e"
+border-alpha     = 1.0
+selection        = "#b659ff"
+selection-alpha  = 0.45
+
+[image-picker]
+scrim                   = "#0e0914"
+scrim-alpha             = 0.5
+text                    = "#c084fc"
+selected-border         = "#b659ff"
+selected-border-alpha   = 1.0
+unselected-border       = "#e2d9ff"
+unselected-border-alpha = 0.28

@@ -1,0 +1,36 @@
+mode = "dark"
+
+# Accent + neutral tones -----------------------------------------------------
+accent = "#b659ff"            # Radiant violet — primary accent (more vibrant)
+selection = "#241833"         # Shadow violet — matches alacritty bright.black
+muted = "#6b5a8f"             # Muted lavender
+
+# Backgrounds (dark → light layers) -----------------------------------------
+background = "#0e0914"        # Deep violet black
+dark_background = "#0a060e"
+darker_background = "#050308"
+lighter_background = "#191226" # Deep amethyst surface
+
+# Foregrounds ---------------------------------------------------------------
+# foreground is used for bar text AND tray icons; more purple = less "white" look
+foreground = "#e2d9ff"        # Soft lavender glow — matches original (terminal white too)
+dark_foreground = "#6b5a8f"   # Muted
+light_foreground = "#c084fc"  # Electric lilac
+bright_foreground = "#ffffff" # High-emphasis pure white
+
+# ANSI palette (matches ORIGINAL Purple Glow alacritty exactly) -------------
+red = "#ff4c9e"     # Magenta signal
+yellow = "#7b9eff"  # Soft electric blue (Purple Glow reassigns yellow slot)
+orange = "#ff9a4c"
+green = "#7efff5"   # Aqua glow
+cyan = "#c084fc"    # Electric lilac
+blue = "#9b5bff"    # Neon violet
+magenta = "#b659ff" # Radiant purple
+brown = "#4a2e6b"
+
+bright_red = "#ff79c6"
+bright_yellow = "#ffe990"
+bright_green = "#94fff7"
+bright_cyan = "#a5bfff"
+bright_blue = "#b084ff"
+bright_magenta = "#d5a6ff"

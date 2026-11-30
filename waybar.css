@@ -1,4 +1,15 @@
 
+/* ---------- Palette ---------- */
+@define-color foreground #e2d9ff;
+@define-color background #0e0914;
+@define-color muted      #6b5a8f;
+@define-color primary    #9b5bff;
+@define-color secondary  #b659ff;
+@define-color success    #d5a6ff;
+@define-color info       #b084ff;
+@define-color warning    #ffe990;
+@define-color error      #ff4c9e;
+
 /* ---------- Base ---------- */
 * {
   background: transparent;
@@ -60,13 +71,13 @@ window#waybar {
 #custom-omarchy { color: @primary; text-shadow: 0 0 6px rgba(155, 91, 255, 0.55); }
 #clock          { color: #efe6ff; font-weight: bold; letter-spacing: 0.5px;
                   text-shadow: 0 0 6px rgba(213, 76, 255, 0.45); }
-#custom-weather { color: @success; text-shadow: 0 0 5px rgba(126, 255, 245, 0.4); }
+#custom-weather { color: @success; text-shadow: 0 0 5px rgba(213, 166, 255, 0.5); }
 #custom-update  { color: @warning; }
 #bluetooth      { color: @secondary; text-shadow: 0 0 5px rgba(182, 89, 255, 0.5); }
-#network        { color: @info;      text-shadow: 0 0 5px rgba(123, 158, 255, 0.45); }
+#network        { color: @info;      text-shadow: 0 0 5px rgba(176, 132, 255, 0.5); }
 #pulseaudio     { color: @primary;   text-shadow: 0 0 5px rgba(155, 91, 255, 0.5); }
 #cpu            { color: @secondary; text-shadow: 0 0 5px rgba(182, 89, 255, 0.45); }
-#battery        { color: @success;   text-shadow: 0 0 5px rgba(126, 255, 245, 0.4); }
+#battery        { color: @success;   text-shadow: 0 0 5px rgba(213, 166, 255, 0.5); }
 
 /* Status-reactive */
 #battery.warning:not(.charging),
